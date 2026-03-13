@@ -1,0 +1,5 @@
+Add your background music here as:
+
+assets/audio/bgm.mp3
+
+Tip: keep the file size small so it loads fast on phones.
