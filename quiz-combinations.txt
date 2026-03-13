@@ -1,0 +1,228 @@
+TAGALOG QUIZ POEM COMBINATIONS (27 TOTAL)
+
+Each combination has a unique filename code: quiz-X-Y-Z.mp3
+X = Answer 1 (0:Warm Hug, 1:Sweet Message, 2:Calm Day)
+Y = Answer 2 (0:Cute/Soft, 1:Fun/Chaotic, 2:Quiet/Deep)
+Z = Answer 3 (0:Consistent, 1:Gentle, 2:Honest)
+
+---
+
+1. quiz-0-0-0.mp3
+(Warm Hug + Cute/Soft + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, pananatilihin ko ang yakap na mahigpit ,at sa dilim tayo ay tatawid.
+Pangako ko’y katatagan, parang bundok na di matinag,Laging naririto, sa liwanag man o sa oras na walang sinag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+2. quiz-0-0-1.mp3
+(Warm Hug + Cute/Soft + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+3. quiz-0-0-2.mp3
+(Warm Hug + Cute/Soft + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+4. quiz-0-1-0.mp3
+(Warm Hug + Fun/Chaotic + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+5. quiz-0-1-1.mp3
+(Warm Hug + Fun/Chaotic + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+6. quiz-0-1-2.mp3
+(Warm Hug + Fun/Chaotic + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+7. quiz-0-2-0.mp3
+(Warm Hug + Quiet/Deep + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+8. quiz-0-2-1.mp3
+(Warm Hug + Quiet/Deep + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+9. quiz-0-2-2.mp3
+(Warm Hug + Quiet/Deep + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang yakap, init na bumabalot, sa bisig ko’y ligtas, papawiin ang takot.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+---
+
+10. quiz-1-0-0.mp3
+(Sweet Message + Cute/Soft + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+11. quiz-1-0-1.mp3
+(Sweet Message + Cute/Soft + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+12. quiz-1-0-2.mp3
+(Sweet Message + Cute/Soft + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+13. quiz-1-1-0.mp3
+(Sweet Message + Fun/Chaotic + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+14. quiz-1-1-1.mp3
+(Sweet Message + Fun/Chaotic + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+15. quiz-1-1-2.mp3
+(Sweet Message + Fun/Chaotic + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+16. quiz-1-2-0.mp3
+(Sweet Message + Quiet/Deep + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+17. quiz-1-2-1.mp3
+(Sweet Message + Quiet/Deep + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+18. quiz-1-2-2.mp3
+(Sweet Message + Quiet/Deep + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang salita, matamis na himig, bawat letra’y bulaklak, sa iyo’y didilig.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+---
+
+19. quiz-2-0-0.mp3
+(Calm Day + Cute/Soft + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+20. quiz-2-0-1.mp3
+(Calm Day + Cute/Soft + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+21. quiz-2-0-2.mp3
+(Calm Day + Cute/Soft + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa iyo ang lambing, parang ulap sa himpapawid, sikat ng araw ka, sa dilim ay tumatawid.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+22. quiz-2-1-0.mp3
+(Calm Day + Fun/Chaotic + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+23. quiz-2-1-1.mp3
+(Calm Day + Fun/Chaotic + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+24. quiz-2-1-2.mp3
+(Calm Day + Fun/Chaotic + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa atin ang saya, tawanan na walang humpay, kahit mundo’y magulo, tayong dalawa’y magkaakbay.
+Pangako ko’y katotohanan, salamin na malinaw, walang itatago, pag-ibig ay umaapaw.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+25. quiz-2-2-0.mp3
+(Calm Day + Quiet/Deep + Consistent)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+26. quiz-2-2-1.mp3
+(Calm Day + Quiet/Deep + Gentle)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y pag-unawa, parang agos na banayad, sa bawat hakbang mo, ako ang iyong alagad.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.
+
+27. quiz-2-2-2.mp3
+(Calm Day + Quiet/Deep + Honest)
+Sumagot ang puso mo, tinig ay narinig, kaya heto ang puso ko, sa iyo’y pumipintig.
+Pinili mo ang payapa, tahimik na mundo, poprotektahan ko ito, kahit gumuho ang tadhana.
+Bagay sa akin ang lalim, tahimik mong pagkatao, doon ako sisisid, sa puso mong totoo.
+Pangako ko’y katatagan, parang bundok na di matinag, laging naririto, sa liwanag man o sa banaag.
+Subukan mong muli, ibang landas ay tahakin, ibang wakas man, ikaw pa rin ang mamahalin.

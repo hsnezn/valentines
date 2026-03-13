@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4d6d" />
+    <title>For You</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen" aria-labelledby="lock-title">
+        <header class="top">
+          <div class="brand">
+            <div class="brand__mark" aria-hidden="true">♥</div>
+            <div class="brand__text">
+              <div class="brand__title">For my misha</div>
+              <div class="brand__sub">A small Valentine gift to Misha</div>
+            </div>
+          </div>
+        </header>
+
+        <div class="card">
+          <h1 class="h1" id="lock-title">Enter the password</h1>
+          <p class="muted">This part is just for my misha.</p>
+
+          <form class="form" id="lock-form" autocomplete="off">
+            <label class="field">
+              <span class="field__label">Password</span>
+              <input
+                class="input"
+                id="password"
+                name="password"
+                type="password"
+                inputmode="text"
+                autocomplete="off"
+                placeholder="Type it here…"
+                required
+              />
+            </label>
+            <button class="btn btn--primary" type="submit">Unlock</button>
+            <div class="error" id="lock-error" role="alert" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <footer class="footer muted">
+          <span>Made with care.</span>
+        </footer>
+      </section>
+    </main>
+
+    <script src="./js/common.js" defer></script>
+    <script src="./js/bgm.js" defer></script>
+    <script src="./js/lock.js" defer></script>
+  </body>
+</html>

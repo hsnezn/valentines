@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4d6d" />
+    <title>Sweet Quiz</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen" aria-labelledby="quiz-title">
+        <header class="top top--sticky">
+          <a class="chip chip--link" href="./menu.html">Back</a>
+          <div class="top__title" id="quiz-title">Sweet Quiz</div>
+          <button class="chip" id="quiz-reset" type="button">Restart</button>
+        </header>
+
+        <div class="card">
+          <div class="muted" id="quiz-progress">Question 1</div>
+          <h2 class="h2" id="quiz-question">…</h2>
+          <div class="stack" id="quiz-choices"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/common.js" defer></script>
+    <script src="./js/bgm.js" defer></script>
+
+    <script src="./js/quiz.js" defer></script>
+  </body>
+</html>

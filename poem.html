@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4d6d" />
+    <title>Poem</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen" aria-labelledby="poem-title">
+        <header class="top top--sticky">
+          <a class="chip chip--link" href="./menu.html">Menu</a>
+          <div class="top__title" id="poem-title">For You</div>
+          <button class="chip" id="poem-share" type="button">Copy Link</button>
+        </header>
+
+        <div class="card">
+          <div class="poem-meta muted" id="poem-meta">A poem</div>
+          <article class="poem" id="poem-text"></article>
+          <div class="divider"></div>
+          <div class="stack">
+            <audio class="audio" id="poem-audio" controls preload="metadata">
+              <source src="./assets/audio/poem.mp3" type="audio/mpeg" />
+            </audio>
+            <div class="muted small">
+              If the audio doesn’t play, add your recording at <span class="mono">assets/audio/poem.mp3</span>.
+            </div>
+          </div>
+          <div class="divider"></div>
+          <a class="btn btn--primary btn--link" href="./menu.html">Back to menu</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/common.js" defer></script>
+    <script src="./js/bgm.js" defer></script>
+
+    <script src="./js/poem.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4d6d" />
+    <title>Tap Hearts</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen" aria-labelledby="tap-title">
+        <header class="top top--sticky">
+          <a class="chip chip--link" href="./menu.html">Back</a>
+          <div class="top__title" id="tap-title">Tap Hearts</div>
+          <button class="chip" id="tap-start" type="button">Start</button>
+        </header>
+
+        <div class="card">
+          <div class="row">
+            <div class="pill" id="tap-score">Score: 0</div>
+            <div class="pill" id="tap-time">Time: 15</div>
+          </div>
+          <div class="tap-area" id="tap-area" aria-label="Tap area">
+            <button class="heart" id="tap-heart" type="button" aria-label="Heart">♥</button>
+          </div>
+          <div class="muted">Tap the heart as many times as you can.</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/common.js" defer></script>
+    <script src="./js/bgm.js" defer></script>
+
+    <script src="./js/tap.js" defer></script>
+  </body>
+</html>

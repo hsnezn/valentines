@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ff4d6d" />
+    <title>Pictures</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="screen" aria-labelledby="gallery-title">
+        <header class="top top--sticky">
+          <a class="chip chip--link" href="./menu.html">Back</a>
+          <div class="top__title" id="gallery-title">Pictures</div>
+          <a class="chip chip--link" href="./poem.html" id="gallery-poem">Poem</a>
+        </header>
+
+        <div class="card">
+          <p class="muted">
+           My Beautiful Girl <span class="mono">Misha</span>.
+          </p>
+          <div class="gallery" id="gallery-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./js/common.js" defer></script>
+    <script src="./js/bgm.js" defer></script>
+
+    <script src="./js/gallery.js" defer></script>
+  </body>
+</html>
